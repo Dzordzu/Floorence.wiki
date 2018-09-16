@@ -6,4 +6,4 @@
 1. Adding cache
 1. Digging deeper
 ## Contributing
-Any help will be welcome :smiley: 
+Any help will be welcomed :smiley: 
